@@ -6,6 +6,7 @@ The site for Digital Credentials Commons, served by GitHub Pages from this repo 
 
 - `index.html`: the home page
 - `standards.html`: the standards page, at /standards. It renders the standards catalog in DCC's planning repo; change the catalog first. Every id on it is a permanent URL. Locally, open /standards.html.
+- `legal/wallet/terms.html`, `legal/wallet/privacy.html`: the Learner Credential Wallet's terms of use and privacy notice, at /legal/wallet/terms and /legal/wallet/privacy. Wallet deployments link to these addresses, so never move or rename them. They are placeholders until Legal's final copy arrives ([lcw-front-end#314](https://github.com/digitalcredentials/lcw-front-end/issues/314)). They use root paths (`/assets/...`) because they sit two folders down.
 - `assets/css/site.css`: styles
 - `assets/js/site.js`: the home page's feature flags, form handling and the hero animation
 - `assets/js/menu.js`: the phone header menu, on every page. Each page's header repeats the same links
